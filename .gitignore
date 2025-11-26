@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+/app/vendor/
+/app/node_modules/
+/app/storage/
+/app/bootstrap/cache/
+/app/.env
+
+
+*.log
